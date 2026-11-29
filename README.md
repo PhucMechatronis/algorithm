@@ -32,6 +32,7 @@ Practice algorithms on LeetCode
 | [0875-koko-eating-bananas](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,6 +67,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0179-largest-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0179-largest-number/) | Medium |
 | [0561-array-partition](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0561-array-partition/) | Easy |
+| [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,4 +145,9 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0198-house-robber](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0213-house-robber-ii/) | Medium |
+| [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
 <!---LeetCode Topics End-->
