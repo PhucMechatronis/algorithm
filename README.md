@@ -96,6 +96,7 @@ Practice algorithms on LeetCode
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0268-missing-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0367-valid-perfect-square/) | Easy |
