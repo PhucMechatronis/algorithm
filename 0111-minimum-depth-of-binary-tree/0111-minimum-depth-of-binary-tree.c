@@ -37,5 +37,6 @@ int minDepth(struct TreeNode* root) {
           }
           dept++;
      }
+     free(Queue);
      return dept;
 }
