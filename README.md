@@ -156,16 +156,19 @@ Practice algorithms on LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
