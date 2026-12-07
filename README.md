@@ -22,6 +22,7 @@ Practice algorithms on LeetCode
 | [0169-majority-element](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0179-largest-number/) | Medium |
 | [0198-house-robber](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0268-missing-number/) | Easy |
@@ -161,12 +162,14 @@ Practice algorithms on LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 ## Binary Tree
@@ -176,5 +179,10 @@ Practice algorithms on LeetCode
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
