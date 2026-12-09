@@ -33,6 +33,7 @@ Practice algorithms on LeetCode
 | [0704-binary-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
 ## Linked List
@@ -172,6 +173,7 @@ Practice algorithms on LeetCode
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
+| [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -181,6 +183,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
