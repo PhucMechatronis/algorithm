@@ -36,6 +36,7 @@ Practice algorithms on LeetCode
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +175,7 @@ Practice algorithms on LeetCode
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,6 +186,7 @@ Practice algorithms on LeetCode
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
