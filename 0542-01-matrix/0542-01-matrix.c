@@ -13,7 +13,6 @@ int** updateMatrix(int** mat, int matSize, int* matColSize, int* returnSize, int
     int Queue[10000][2];
     int front=0;
     int rear=0;
-    // Duyệt từng phần tử nếu nó là 0 đưa tọa độ nó vào queue
     for(int i=0;i<matSize;i++)
     {
         for(int j=0;j<matColSize[0];j++)
@@ -32,7 +31,6 @@ int** updateMatrix(int** mat, int matSize, int* matColSize, int* returnSize, int
     {
         int Go=rear-front;
         count++;
-        // Giờ trong queue đã có Go phần tử 0, xử lý nó , cái nào đọc rồi ghi nháp là 2, ghi kết quả 1 vào mảng trả về , thêm các phần từ mới vào queue
         for(int k=0;k<Go;k++)
         {
             if(Queue[front][0]==0)
@@ -41,8 +39,8 @@ int** updateMatrix(int** mat, int matSize, int* matColSize, int* returnSize, int
             }
             else if(Draft_array[Queue[front][0]-1][Queue[front][1]]==1)
             {
-                Draft_array[Queue[front][0]-1][Queue[front][1]]=2; // Đưa nháp về 2
-                return_array[Queue[front][0]-1][Queue[front][1]]=count;// Xiu sửa thành biến đếm , Đang sửa mảng kết quả
+                Draft_array[Queue[front][0]-1][Queue[front][1]]=2; 
+                return_array[Queue[front][0]-1][Queue[front][1]]=count;
                 Queue[rear][0]=Queue[front][0]-1;
                 Queue[rear++][1]=Queue[front][1];
             }
@@ -79,7 +77,7 @@ int** updateMatrix(int** mat, int matSize, int* matColSize, int* returnSize, int
                 Queue[rear][0]=Queue[front][0];
                 Queue[rear++][1]=Queue[front][1]+1;
             }
-            front++;// Tăng front lên 
+            front++;
         }
         
     }
