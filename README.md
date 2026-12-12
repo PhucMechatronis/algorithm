@@ -28,6 +28,7 @@ Practice algorithms on LeetCode
 | [0268-missing-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0414-third-maximum-number/) | Easy |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
 | [0561-array-partition](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0561-array-partition/) | Easy |
 | [0622-design-circular-queue](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0622-design-circular-queue/) | Medium |
 | [0704-binary-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0704-binary-search/) | Easy |
@@ -150,6 +151,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0198-house-robber](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0213-house-robber-ii/) | Medium |
+| [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
 | [1388-pizza-with-3n-slices](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1388-pizza-with-3n-slices/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -173,6 +175,7 @@ Practice algorithms on LeetCode
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
@@ -185,6 +188,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
+| [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Union-Find
