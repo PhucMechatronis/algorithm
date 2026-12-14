@@ -1,3 +1,4 @@
+#include <stdint.h>
 bool isBipartite(int** graph, int graphSize, int* graphColSize) {
     int draft[graphSize];// Mảng đánh dấu màu
     for(int i=0;i<graphSize;i++)
@@ -5,8 +6,8 @@ bool isBipartite(int** graph, int graphSize, int* graphColSize) {
         draft[i]=0;
     }
     int Queue[graphSize];
-    int front=0;
-    int rear=0;
+    uint8_t front=0;
+    uint8_t rear=0;
     for(int k=0;k<graphSize;k++)
     {
         if(draft[k]==0)
