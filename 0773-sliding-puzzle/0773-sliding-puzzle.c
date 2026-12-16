@@ -102,11 +102,11 @@ int slidingPuzzle(int** board, int boardSize, int* boardColSize) {
                 if(check_visit(visited,transform(Draft))==true)
                 {
                     visited[visit_rear++]=transform(Draft);
-                    for(int i=0;i<2;i++)
+                    for(int m=0;m<2;m++)
                     {
-                        for(int j=0;j<3;j++)
+                        for(int n=0;n<3;n++)
                         {
-                            Queue[rear][i][j]=Draft[i][j];
+                            Queue[rear][m][n]=Draft[m][n];
                         }
                     }
                     rear++;
@@ -139,11 +139,11 @@ int slidingPuzzle(int** board, int boardSize, int* boardColSize) {
                 if(check_visit(visited,transform(Draft))==true)
                 {
                     visited[visit_rear++]=transform(Draft);
-                     for(int i=0;i<2;i++)
+                    for(int m=0;m<2;m++)
                     {
-                        for(int j=0;j<3;j++)
+                        for(int n=0;n<3;n++)
                         {
-                            Queue[rear][i][j]=Draft[i][j];
+                            Queue[rear][m][n]=Draft[m][n];
                         }
                     }
                     rear++;
@@ -177,11 +177,11 @@ int slidingPuzzle(int** board, int boardSize, int* boardColSize) {
                 if(check_visit(visited,transform(Draft))==true)
                 {
                     visited[visit_rear++]=transform(Draft);
-                    for(int i=0;i<2;i++)
+                    for(int m=0;m<2;m++)
                     {
-                        for(int j=0;j<3;j++)
+                        for(int n=0;n<3;n++)
                         {
-                            Queue[rear][i][j]=Draft[i][j];
+                            Queue[rear][m][n]=Draft[m][n];
                         }
                     }
                     rear++;
@@ -214,11 +214,11 @@ int slidingPuzzle(int** board, int boardSize, int* boardColSize) {
                 if(check_visit(visited,transform(Draft))==true)
                 {
                     visited[visit_rear++]=transform(Draft);
-                    for(int i=0;i<2;i++)
+                    for(int m=0;m<2;m++)
                     {
-                        for(int j=0;j<3;j++)
+                        for(int n=0;n<3;n++)
                         {
-                            Queue[rear][i][j]=Draft[i][j];
+                            Queue[rear][m][n]=Draft[m][n];
                         }
                     }
                     rear++;
