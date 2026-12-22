@@ -165,12 +165,14 @@ Practice algorithms on LeetCode
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0690-employee-importance](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0690-employee-importance/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
@@ -181,6 +183,7 @@ Practice algorithms on LeetCode
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
@@ -195,6 +198,7 @@ Practice algorithms on LeetCode
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
