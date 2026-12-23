@@ -167,6 +167,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0226-invert-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0690-employee-importance](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0690-employee-importance/) | Medium |
@@ -176,6 +177,7 @@ Practice algorithms on LeetCode
 | [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
+| [0226-invert-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0226-invert-binary-tree/) | Easy |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
@@ -188,6 +190,7 @@ Practice algorithms on LeetCode
 | [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
+| [0226-invert-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0226-invert-binary-tree/) | Easy |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
@@ -202,6 +205,7 @@ Practice algorithms on LeetCode
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0226-invert-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
