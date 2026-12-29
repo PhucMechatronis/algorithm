@@ -6,6 +6,7 @@ Practice algorithms on LeetCode
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0079-word-search/) | Medium |
 | [0179-largest-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0179-largest-number/) | Medium |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 ## Stack
@@ -18,6 +19,7 @@ Practice algorithms on LeetCode
 | [0001-two-sum](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0001-two-sum/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0075-sort-colors](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0075-sort-colors/) | Medium |
+| [0079-word-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0079-word-search/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0169-majority-element](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0179-largest-number/) | Medium |
@@ -177,6 +179,7 @@ Practice algorithms on LeetCode
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0079-word-search/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
@@ -215,6 +218,7 @@ Practice algorithms on LeetCode
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0542-01-matrix](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0542-01-matrix/) | Medium |
@@ -242,6 +246,7 @@ Practice algorithms on LeetCode
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0079-word-search/) | Medium |
 | [0773-sliding-puzzle](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0773-sliding-puzzle/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
