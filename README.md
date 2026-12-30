@@ -190,6 +190,7 @@ Practice algorithms on LeetCode
 | [0690-employee-importance](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0690-employee-importance/) | Medium |
 | [0733-flood-fill](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -205,6 +206,7 @@ Practice algorithms on LeetCode
 | [0733-flood-fill](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0773-sliding-puzzle](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0773-sliding-puzzle/) | Hard |
 | [0785-is-graph-bipartite](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/PhucLe-mechatronics/algorithm/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Binary Tree
@@ -235,6 +237,7 @@ Practice algorithms on LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/PhucLe-mechatronics/algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
